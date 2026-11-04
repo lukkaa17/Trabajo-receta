@@ -1,72 +1,118 @@
-body {
-  background-color: #c9c4e9; /* Crema cálido, ideal para comida */
-font-size: 16px; /* Tamaño estándar legible */
 
+
+body {
+  background-color: #c9c4e9;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 h1 {
-  color: #d32f2f; /* Rojo vibrante inspirado en la comida mexicana */
+  color: #d32f2f;
   font-size: 2.5rem;
   text-align: center;
+  margin: 0;
 }
 
 h2 {
-  color: hsl(123, 43%, 39%); /* Verde cilantro fresco */
+  color: hsl(123, 43%, 39%);
   width: 100%;
 }
 
 h3 {
-  color: hsl(240, 100%, 50%); /* Azul celeste */
+  color: hsl(138, 91%, 22%);
   width: 100%;
 }
 
+ol,
 ul {
-color: #ff0000;
+  color: #ff0000;
   width: 100%;
   text-align: left;
 }
 
-ol {
- color: #ff0000;
-  width: 100%;
+section {
+  background-color: #ee7f7f;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-a {
-  color: #D32F2F;
-  display: inline-block;
-  text-decoration: none;
+.contenido {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 p {
-  color: #6b51ff;
-  text-align: center;
+  color: #800808;
+  line-height: 1.6;
+  margin-bottom: 15px;
 }
-li {
- color: #ff0000;
-}
-
-iframe {
-  max-width: 100%;
-  width: 600px;
-  height: 350px;
-  border: none;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  margin: 15px 0;
-}
-
 header {
-  background-color: #ff4747; /* Rojo vibrante */
-  color: #fff;
+  background-color: #b05ae6;
+  color: #ffffff;
   padding: 20px;
-  text-align: center;
-  border-bottom: 5px solid #6b51ff; /* Azul celeste */
+  border: 2px solid #000000;
+  margin: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Se acomoda uno debajo de otro en pantallas chicas */
 }
 
-section {
-  background-color: #9af152; /* Fondo claro para contraste */
+.logo {
+  border: 2px solid #000000;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  color: #000000;
+  text-align: center;
+}
+
+
+footer {
+  background-color: #ffffff;
+  color: #000000;
   padding: 20px;
-  margin: 20px auto;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #000000;
+  margin: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Se acomoda uno debajo de otro en pantallas chicas[cite: 1] */
+}
+
+.caja-footer {
+  border: 2px solid #000000;
+  padding: 10px;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+/* Estilo para las cajas de redes sociales naranjas */
+.redes-sociales {
+  display: flex;
+  gap: 8px;
+  background-color: #b0b0b0;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.icono {
+  width: 35px;
+  height: 35px;
+  background-color: #e59800;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight: bold;
 }

@@ -1,12 +1,17 @@
 
-
-body {
-  background-color: #c9c4e9;
-  font-size: 16px;
-  font-family: Arial, sans-serif;
+* {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+}
+
+/* TODO el fondo de la pantalla completo */
+html, body {
+  background-color: #c9c4e9; /* El color de fondo total que tenías */
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  width: 100%;
 }
 
 h1 {
@@ -31,6 +36,7 @@ ul {
   color: #ff0000;
   width: 100%;
   text-align: left;
+  padding-left: 20px;
 }
 
 section {
@@ -47,13 +53,9 @@ section {
   margin: 0 auto;
 }
 
-p {
-  color: #800808;
-  line-height: 1.6;
-  margin-bottom: 15px;
-}
+
 header {
-  background-color: #b05ae6;
+  background-color: #b05ae6; /* Tu color violeta para el header */
   color: #ffffff;
   padding: 20px;
   border: 2px solid #000000;
@@ -63,7 +65,7 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  flex-wrap: wrap; /* Se acomoda uno debajo de otro en pantallas chicas */
+  flex-wrap: wrap; /* Cumple el punto 4 del TP4 */
 }
 
 .logo {
@@ -74,7 +76,9 @@ header {
   text-align: center;
 }
 
-
+/* ==========================================
+   FOOTER CON FLEXBOX Y FLEX-WRAP (TP4)
+   ========================================== */
 footer {
   background-color: #ffffff;
   color: #000000;
@@ -86,7 +90,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  flex-wrap: wrap; /* Se acomoda uno debajo de otro en pantallas chicas[cite: 1] */
+  flex-wrap: wrap; /* Cumple el punto 4 del TP4 */
 }
 
 .caja-footer {
@@ -96,7 +100,7 @@ footer {
   background-color: #f0f0f0;
 }
 
-/* Estilo para las cajas de redes sociales naranjas */
+/* Redes sociales */
 .redes-sociales {
   display: flex;
   gap: 8px;
